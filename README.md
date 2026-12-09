@@ -52,3 +52,4 @@ Double-click [run_dashboard.bat](run_dashboard.bat) (or run `java MotorDashboard
 | `TEMP_SENSOR_ERROR` | DS18B20 missing/disconnected or out of range | Relay **OFF**, slow diagnostic beep |
 | `VIB_SENSOR_ERROR` | MPU6050 I2C read failure / hung | Relay **OFF**, slow diagnostic beep |
 "# 2117250020496_WATERSORT" 
+"# 2117250020496_WaterTreatmentApp" 
