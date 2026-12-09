@@ -53,3 +53,4 @@ Double-click [run_dashboard.bat](run_dashboard.bat) (or run `java MotorDashboard
 | `VIB_SENSOR_ERROR` | MPU6050 I2C read failure / hung | Relay **OFF**, slow diagnostic beep |
 "# 2117250020496_WATERSORT" 
 "# 2117250020496_WaterTreatmentApp" 
+"# 2117250020496_WaterTreatmentApp" 
